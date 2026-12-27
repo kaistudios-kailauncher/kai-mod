@@ -45,7 +45,9 @@ public class KaiWardrobe implements ClientModInitializer {
             worker.execute(() -> sync(mc, ids));
         });
     }
-
+    public static JsonObject wornBy(UUID id) {
+        return PLAYERS.get(id);
+    }
     private void sync(Minecraft mc, List<String> ids) {
         try {
             Path file = Path.of(System.getProperty("user.home"), ".kailauncher", "cosmetics.json");
