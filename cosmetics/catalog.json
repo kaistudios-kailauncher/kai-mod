@@ -1,0 +1,1547 @@
+{
+  "items": [
+    {
+      "id": "kai_phoenix_wings",
+      "name": "Kai Phoenix Wings",
+      "category": "wings",
+      "parts": [
+        {
+          "anchor": "body",
+          "size": [
+            10,
+            14,
+            0.2
+          ],
+          "pos": [
+            6,
+            4,
+            -2.6
+          ],
+          "rot": [
+            0,
+            0,
+            0
+          ],
+          "tex": 0,
+          "faces": "flat",
+          "anim": {
+            "pivot": [
+              1,
+              3,
+              -2.6
+            ],
+            "axis": "y",
+            "amp": 8,
+            "speed": 2.2
+          },
+          "hinge": [
+            1,
+            3,
+            -2.6
+          ],
+          "mirror": false,
+          "tilt": [
+            -12,
+            22,
+            0
+          ]
+        },
+        {
+          "anchor": "body",
+          "size": [
+            10,
+            14,
+            0.2
+          ],
+          "pos": [
+            15.502957262759963,
+            4,
+            -0.18078104400332284
+          ],
+          "rot": [
+            0,
+            0,
+            0
+          ],
+          "tex": 1,
+          "faces": "flat",
+          "anim": {
+            "pivot": [
+              1,
+              3,
+              -2.6
+            ],
+            "axis": "y",
+            "amp": 8,
+            "speed": 2.2
+          },
+          "hinge": [
+            1,
+            3,
+            -2.6
+          ],
+          "mirror": false,
+          "tilt": [
+            -12,
+            36,
+            0
+          ]
+        },
+        {
+          "anchor": "body",
+          "size": [
+            7,
+            9,
+            0.2
+          ],
+          "pos": [
+            4.5,
+            4.5,
+            -2.15
+          ],
+          "rot": [
+            0,
+            0,
+            0
+          ],
+          "tex": 0,
+          "faces": "flat",
+          "anim": {
+            "pivot": [
+              1,
+              3,
+              -2.6
+            ],
+            "axis": "y",
+            "amp": 8,
+            "speed": 2.2
+          },
+          "hinge": [
+            1,
+            3,
+            -2.6
+          ],
+          "mirror": false,
+          "tilt": [
+            -12,
+            22,
+            0
+          ]
+        },
+        {
+          "anchor": "body",
+          "size": [
+            10,
+            14,
+            0.2
+          ],
+          "pos": [
+            -6,
+            4,
+            -2.6
+          ],
+          "rot": [
+            0,
+            0,
+            0
+          ],
+          "tex": 0,
+          "faces": "flat",
+          "anim": {
+            "pivot": [
+              -1,
+              3,
+              -2.6
+            ],
+            "axis": "y",
+            "amp": -8,
+            "speed": 2.2
+          },
+          "hinge": [
+            -1,
+            3,
+            -2.6
+          ],
+          "mirror": true,
+          "tilt": [
+            -12,
+            -22,
+            0
+          ]
+        },
+        {
+          "anchor": "body",
+          "size": [
+            10,
+            14,
+            0.2
+          ],
+          "pos": [
+            -15.502957262759963,
+            4,
+            -0.18078104400332284
+          ],
+          "rot": [
+            0,
+            0,
+            0
+          ],
+          "tex": 1,
+          "faces": "flat",
+          "anim": {
+            "pivot": [
+              -1,
+              3,
+              -2.6
+            ],
+            "axis": "y",
+            "amp": -8,
+            "speed": 2.2
+          },
+          "hinge": [
+            -1,
+            3,
+            -2.6
+          ],
+          "mirror": true,
+          "tilt": [
+            -12,
+            -36,
+            0
+          ]
+        },
+        {
+          "anchor": "body",
+          "size": [
+            7,
+            9,
+            0.2
+          ],
+          "pos": [
+            -4.5,
+            4.5,
+            -2.15
+          ],
+          "rot": [
+            0,
+            0,
+            0
+          ],
+          "tex": 0,
+          "faces": "flat",
+          "anim": {
+            "pivot": [
+              -1,
+              3,
+              -2.6
+            ],
+            "axis": "y",
+            "amp": -8,
+            "speed": 2.2
+          },
+          "hinge": [
+            -1,
+            3,
+            -2.6
+          ],
+          "mirror": true,
+          "tilt": [
+            -12,
+            -22,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "void_dragon_wings",
+      "name": "Void Dragon Wings",
+      "category": "wings",
+      "parts": [
+        {
+          "anchor": "body",
+          "size": [
+            10,
+            14,
+            0.2
+          ],
+          "pos": [
+            6,
+            4,
+            -2.6
+          ],
+          "rot": [
+            0,
+            0,
+            0
+          ],
+          "tex": 0,
+          "faces": "flat",
+          "anim": {
+            "pivot": [
+              1,
+              3,
+              -2.6
+            ],
+            "axis": "y",
+            "amp": 8,
+            "speed": 2.2
+          },
+          "hinge": [
+            1,
+            3,
+            -2.6
+          ],
+          "mirror": false,
+          "tilt": [
+            -12,
+            22,
+            0
+          ]
+        },
+        {
+          "anchor": "body",
+          "size": [
+            10,
+            14,
+            0.2
+          ],
+          "pos": [
+            15.502957262759963,
+            4,
+            -0.18078104400332284
+          ],
+          "rot": [
+            0,
+            0,
+            0
+          ],
+          "tex": 1,
+          "faces": "flat",
+          "anim": {
+            "pivot": [
+              1,
+              3,
+              -2.6
+            ],
+            "axis": "y",
+            "amp": 8,
+            "speed": 2.2
+          },
+          "hinge": [
+            1,
+            3,
+            -2.6
+          ],
+          "mirror": false,
+          "tilt": [
+            -12,
+            36,
+            0
+          ]
+        },
+        {
+          "anchor": "body",
+          "size": [
+            7,
+            9,
+            0.2
+          ],
+          "pos": [
+            4.5,
+            4.5,
+            -2.15
+          ],
+          "rot": [
+            0,
+            0,
+            0
+          ],
+          "tex": 0,
+          "faces": "flat",
+          "anim": {
+            "pivot": [
+              1,
+              3,
+              -2.6
+            ],
+            "axis": "y",
+            "amp": 8,
+            "speed": 2.2
+          },
+          "hinge": [
+            1,
+            3,
+            -2.6
+          ],
+          "mirror": false,
+          "tilt": [
+            -12,
+            22,
+            0
+          ]
+        },
+        {
+          "anchor": "body",
+          "size": [
+            10,
+            14,
+            0.2
+          ],
+          "pos": [
+            -6,
+            4,
+            -2.6
+          ],
+          "rot": [
+            0,
+            0,
+            0
+          ],
+          "tex": 0,
+          "faces": "flat",
+          "anim": {
+            "pivot": [
+              -1,
+              3,
+              -2.6
+            ],
+            "axis": "y",
+            "amp": -8,
+            "speed": 2.2
+          },
+          "hinge": [
+            -1,
+            3,
+            -2.6
+          ],
+          "mirror": true,
+          "tilt": [
+            -12,
+            -22,
+            0
+          ]
+        },
+        {
+          "anchor": "body",
+          "size": [
+            10,
+            14,
+            0.2
+          ],
+          "pos": [
+            -15.502957262759963,
+            4,
+            -0.18078104400332284
+          ],
+          "rot": [
+            0,
+            0,
+            0
+          ],
+          "tex": 1,
+          "faces": "flat",
+          "anim": {
+            "pivot": [
+              -1,
+              3,
+              -2.6
+            ],
+            "axis": "y",
+            "amp": -8,
+            "speed": 2.2
+          },
+          "hinge": [
+            -1,
+            3,
+            -2.6
+          ],
+          "mirror": true,
+          "tilt": [
+            -12,
+            -36,
+            0
+          ]
+        },
+        {
+          "anchor": "body",
+          "size": [
+            7,
+            9,
+            0.2
+          ],
+          "pos": [
+            -4.5,
+            4.5,
+            -2.15
+          ],
+          "rot": [
+            0,
+            0,
+            0
+          ],
+          "tex": 0,
+          "faces": "flat",
+          "anim": {
+            "pivot": [
+              -1,
+              3,
+              -2.6
+            ],
+            "axis": "y",
+            "amp": -8,
+            "speed": 2.2
+          },
+          "hinge": [
+            -1,
+            3,
+            -2.6
+          ],
+          "mirror": true,
+          "tilt": [
+            -12,
+            -22,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cyber_mecha_wings",
+      "name": "Cyber Mecha Wings",
+      "category": "wings",
+      "parts": [
+        {
+          "anchor": "body",
+          "size": [
+            10,
+            14,
+            0.2
+          ],
+          "pos": [
+            6,
+            4,
+            -2.6
+          ],
+          "rot": [
+            0,
+            0,
+            0
+          ],
+          "tex": 0,
+          "faces": "flat",
+          "anim": {
+            "pivot": [
+              1,
+              3,
+              -2.6
+            ],
+            "axis": "y",
+            "amp": 8,
+            "speed": 2.2
+          },
+          "hinge": [
+            1,
+            3,
+            -2.6
+          ],
+          "mirror": false,
+          "tilt": [
+            -12,
+            22,
+            0
+          ]
+        },
+        {
+          "anchor": "body",
+          "size": [
+            10,
+            14,
+            0.2
+          ],
+          "pos": [
+            15.502957262759963,
+            4,
+            -0.18078104400332284
+          ],
+          "rot": [
+            0,
+            0,
+            0
+          ],
+          "tex": 1,
+          "faces": "flat",
+          "anim": {
+            "pivot": [
+              1,
+              3,
+              -2.6
+            ],
+            "axis": "y",
+            "amp": 8,
+            "speed": 2.2
+          },
+          "hinge": [
+            1,
+            3,
+            -2.6
+          ],
+          "mirror": false,
+          "tilt": [
+            -12,
+            36,
+            0
+          ]
+        },
+        {
+          "anchor": "body",
+          "size": [
+            7,
+            9,
+            0.2
+          ],
+          "pos": [
+            4.5,
+            4.5,
+            -2.15
+          ],
+          "rot": [
+            0,
+            0,
+            0
+          ],
+          "tex": 0,
+          "faces": "flat",
+          "anim": {
+            "pivot": [
+              1,
+              3,
+              -2.6
+            ],
+            "axis": "y",
+            "amp": 8,
+            "speed": 2.2
+          },
+          "hinge": [
+            1,
+            3,
+            -2.6
+          ],
+          "mirror": false,
+          "tilt": [
+            -12,
+            22,
+            0
+          ]
+        },
+        {
+          "anchor": "body",
+          "size": [
+            10,
+            14,
+            0.2
+          ],
+          "pos": [
+            -6,
+            4,
+            -2.6
+          ],
+          "rot": [
+            0,
+            0,
+            0
+          ],
+          "tex": 0,
+          "faces": "flat",
+          "anim": {
+            "pivot": [
+              -1,
+              3,
+              -2.6
+            ],
+            "axis": "y",
+            "amp": -8,
+            "speed": 2.2
+          },
+          "hinge": [
+            -1,
+            3,
+            -2.6
+          ],
+          "mirror": true,
+          "tilt": [
+            -12,
+            -22,
+            0
+          ]
+        },
+        {
+          "anchor": "body",
+          "size": [
+            10,
+            14,
+            0.2
+          ],
+          "pos": [
+            -15.502957262759963,
+            4,
+            -0.18078104400332284
+          ],
+          "rot": [
+            0,
+            0,
+            0
+          ],
+          "tex": 1,
+          "faces": "flat",
+          "anim": {
+            "pivot": [
+              -1,
+              3,
+              -2.6
+            ],
+            "axis": "y",
+            "amp": -8,
+            "speed": 2.2
+          },
+          "hinge": [
+            -1,
+            3,
+            -2.6
+          ],
+          "mirror": true,
+          "tilt": [
+            -12,
+            -36,
+            0
+          ]
+        },
+        {
+          "anchor": "body",
+          "size": [
+            7,
+            9,
+            0.2
+          ],
+          "pos": [
+            -4.5,
+            4.5,
+            -2.15
+          ],
+          "rot": [
+            0,
+            0,
+            0
+          ],
+          "tex": 0,
+          "faces": "flat",
+          "anim": {
+            "pivot": [
+              -1,
+              3,
+              -2.6
+            ],
+            "axis": "y",
+            "amp": -8,
+            "speed": 2.2
+          },
+          "hinge": [
+            -1,
+            3,
+            -2.6
+          ],
+          "mirror": true,
+          "tilt": [
+            -12,
+            -22,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "crimson_katana",
+      "name": "Crimson Katana",
+      "category": "back",
+      "parts": [
+        {
+          "anchor": "body",
+          "size": [
+            1.2,
+            12,
+            0.8
+          ],
+          "pos": [
+            0,
+            -4,
+            -3
+          ],
+          "rot": [
+            0,
+            0,
+            0
+          ],
+          "tex": 1,
+          "hinge": [
+            0,
+            0,
+            -3
+          ],
+          "tilt": [
+            0,
+            0,
+            45
+          ]
+        },
+        {
+          "anchor": "body",
+          "size": [
+            0.8,
+            1.8,
+            0.2
+          ],
+          "pos": [
+            0,
+            2.9,
+            -3
+          ],
+          "rot": [
+            0,
+            0,
+            0
+          ],
+          "tex": 0,
+          "hinge": [
+            0,
+            0,
+            -3
+          ],
+          "tilt": [
+            0,
+            0,
+            45
+          ],
+          "color": "#e4ebf2"
+        },
+        {
+          "anchor": "body",
+          "size": [
+            2.8,
+            0.5,
+            1.8
+          ],
+          "pos": [
+            0,
+            4,
+            -3
+          ],
+          "rot": [
+            0,
+            0,
+            0
+          ],
+          "tex": 0,
+          "hinge": [
+            0,
+            0,
+            -3
+          ],
+          "tilt": [
+            0,
+            0,
+            45
+          ],
+          "color": "#d4a12a"
+        },
+        {
+          "anchor": "body",
+          "size": [
+            0.9,
+            4.6,
+            0.9
+          ],
+          "pos": [
+            0,
+            6.5,
+            -3
+          ],
+          "rot": [
+            0,
+            0,
+            0
+          ],
+          "tex": 0,
+          "hinge": [
+            0,
+            0,
+            -3
+          ],
+          "tilt": [
+            0,
+            0,
+            45
+          ]
+        },
+        {
+          "anchor": "body",
+          "size": [
+            1.1,
+            0.5,
+            1.1
+          ],
+          "pos": [
+            0,
+            9,
+            -3
+          ],
+          "rot": [
+            0,
+            0,
+            0
+          ],
+          "tex": 0,
+          "hinge": [
+            0,
+            0,
+            -3
+          ],
+          "tilt": [
+            0,
+            0,
+            45
+          ],
+          "color": "#d4a12a"
+        }
+      ]
+    },
+    {
+      "id": "golden_shield",
+      "name": "Golden Shield",
+      "category": "back",
+      "parts": [
+        {
+          "anchor": "body",
+          "size": [
+            8,
+            9,
+            1
+          ],
+          "pos": [
+            0,
+            0.5,
+            -3
+          ],
+          "rot": [
+            0,
+            0,
+            0
+          ],
+          "tex": 0
+        },
+        {
+          "anchor": "body",
+          "size": [
+            5,
+            2,
+            1
+          ],
+          "pos": [
+            0,
+            -4.5,
+            -3
+          ],
+          "rot": [
+            0,
+            0,
+            0
+          ],
+          "tex": 0
+        },
+        {
+          "anchor": "body",
+          "size": [
+            2.5,
+            2.5,
+            0.5
+          ],
+          "pos": [
+            0,
+            1,
+            -3.8
+          ],
+          "rot": [
+            0,
+            0,
+            45
+          ],
+          "tex": 1
+        }
+      ]
+    },
+    {
+      "id": "kai_crown",
+      "name": "Kai Crown",
+      "category": "hat",
+      "parts": [
+        {
+          "anchor": "head",
+          "size": [
+            9.6,
+            4,
+            0.3
+          ],
+          "pos": [
+            0,
+            9,
+            4.65
+          ],
+          "rot": [
+            0,
+            0,
+            0
+          ],
+          "tex": 0,
+          "faces": "flat"
+        },
+        {
+          "anchor": "head",
+          "size": [
+            9.6,
+            4,
+            0.3
+          ],
+          "pos": [
+            0,
+            9,
+            -4.65
+          ],
+          "rot": [
+            0,
+            180,
+            0
+          ],
+          "tex": 0,
+          "faces": "flat"
+        },
+        {
+          "anchor": "head",
+          "size": [
+            9.6,
+            4,
+            0.3
+          ],
+          "pos": [
+            4.65,
+            9,
+            0
+          ],
+          "rot": [
+            0,
+            90,
+            0
+          ],
+          "tex": 1,
+          "faces": "flat"
+        },
+        {
+          "anchor": "head",
+          "size": [
+            9.6,
+            4,
+            0.3
+          ],
+          "pos": [
+            -4.65,
+            9,
+            0
+          ],
+          "rot": [
+            0,
+            -90,
+            0
+          ],
+          "tex": 1,
+          "faces": "flat"
+        }
+      ]
+    },
+    {
+      "id": "oni_mask",
+      "name": "Oni Mask",
+      "category": "hat",
+      "parts": [
+        {
+          "anchor": "head",
+          "size": [
+            8.6,
+            4,
+            0.8
+          ],
+          "pos": [
+            0,
+            2,
+            4.6
+          ],
+          "rot": [
+            0,
+            0,
+            0
+          ],
+          "tex": 0
+        },
+        {
+          "anchor": "head",
+          "size": [
+            1,
+            3.5,
+            1
+          ],
+          "pos": [
+            -3,
+            8.5,
+            4.5
+          ],
+          "rot": [
+            0,
+            0,
+            25
+          ],
+          "tex": 1
+        },
+        {
+          "anchor": "head",
+          "size": [
+            1,
+            3.5,
+            1
+          ],
+          "pos": [
+            3,
+            8.5,
+            4.5
+          ],
+          "rot": [
+            0,
+            0,
+            -25
+          ],
+          "tex": 1
+        },
+        {
+          "anchor": "head",
+          "size": [
+            0.8,
+            1.5,
+            0.4
+          ],
+          "pos": [
+            -1.5,
+            1.2,
+            5.2
+          ],
+          "rot": [
+            0,
+            0,
+            0
+          ],
+          "tex": 1
+        },
+        {
+          "anchor": "head",
+          "size": [
+            0.8,
+            1.5,
+            0.4
+          ],
+          "pos": [
+            1.5,
+            1.2,
+            5.2
+          ],
+          "rot": [
+            0,
+            0,
+            0
+          ],
+          "tex": 1
+        }
+      ]
+    },
+    {
+      "id": "fox_ears",
+      "name": "Fox Ears",
+      "category": "hat",
+      "parts": [
+        {
+          "anchor": "head",
+          "size": [
+            4,
+            5,
+            0.4
+          ],
+          "pos": [
+            2.6,
+            10.7,
+            0.5
+          ],
+          "rot": [
+            0,
+            0,
+            -12
+          ],
+          "tex": 0,
+          "faces": "flat",
+          "back": 1,
+          "mirror": false
+        },
+        {
+          "anchor": "head",
+          "size": [
+            4,
+            5,
+            0.4
+          ],
+          "pos": [
+            -2.6,
+            10.7,
+            0.5
+          ],
+          "rot": [
+            0,
+            0,
+            12
+          ],
+          "tex": 0,
+          "faces": "flat",
+          "back": 1,
+          "mirror": true
+        }
+      ]
+    },
+    {
+      "id": "frostbite_gauntlet",
+      "name": "Frostbite Gauntlet",
+      "category": "glove",
+      "parts": [
+        {
+          "anchor": "rightArm",
+          "size": [
+            4.6,
+            7,
+            4.6
+          ],
+          "pos": [
+            -1,
+            -6.6,
+            0
+          ],
+          "rot": [
+            0,
+            0,
+            0
+          ],
+          "tex": 0,
+          "faces": "tube"
+        },
+        {
+          "anchor": "rightArm",
+          "size": [
+            2,
+            3.2,
+            0.25
+          ],
+          "pos": [
+            -4.7,
+            -4.5,
+            0
+          ],
+          "rot": [
+            0,
+            0,
+            -90
+          ],
+          "tex": 1,
+          "faces": "flat",
+          "mirror": true
+        },
+        {
+          "anchor": "rightArm",
+          "size": [
+            2,
+            3.2,
+            0.25
+          ],
+          "pos": [
+            -4.7,
+            -6.5,
+            0
+          ],
+          "rot": [
+            0,
+            0,
+            -90
+          ],
+          "tex": 1,
+          "faces": "flat",
+          "mirror": true
+        },
+        {
+          "anchor": "rightArm",
+          "size": [
+            2,
+            3.2,
+            0.25
+          ],
+          "pos": [
+            -4.7,
+            -8.5,
+            0
+          ],
+          "rot": [
+            0,
+            0,
+            -90
+          ],
+          "tex": 1,
+          "faces": "flat",
+          "mirror": true
+        },
+        {
+          "anchor": "rightArm",
+          "size": [
+            1.4,
+            3,
+            0.25
+          ],
+          "pos": [
+            -2.2,
+            -11.3,
+            -1.4
+          ],
+          "rot": [
+            0,
+            0,
+            0
+          ],
+          "tex": 1,
+          "faces": "flat",
+          "mirror": true
+        },
+        {
+          "anchor": "rightArm",
+          "size": [
+            1.4,
+            3,
+            0.25
+          ],
+          "pos": [
+            -2.2,
+            -11.3,
+            0
+          ],
+          "rot": [
+            0,
+            0,
+            0
+          ],
+          "tex": 1,
+          "faces": "flat",
+          "mirror": true
+        },
+        {
+          "anchor": "rightArm",
+          "size": [
+            1.4,
+            3,
+            0.25
+          ],
+          "pos": [
+            -2.2,
+            -11.3,
+            1.4
+          ],
+          "rot": [
+            0,
+            0,
+            0
+          ],
+          "tex": 1,
+          "faces": "flat",
+          "mirror": true
+        }
+      ]
+    },
+    {
+      "id": "shadow_claw",
+      "name": "Shadow Claw",
+      "category": "glove",
+      "parts": [
+        {
+          "anchor": "rightArm",
+          "size": [
+            4.6,
+            7,
+            4.6
+          ],
+          "pos": [
+            -1,
+            -6.6,
+            0
+          ],
+          "rot": [
+            0,
+            0,
+            0
+          ],
+          "tex": 0,
+          "faces": "tube"
+        },
+        {
+          "anchor": "rightArm",
+          "size": [
+            2,
+            3.2,
+            0.25
+          ],
+          "pos": [
+            -4.7,
+            -4.5,
+            0
+          ],
+          "rot": [
+            0,
+            0,
+            -90
+          ],
+          "tex": 1,
+          "faces": "flat",
+          "mirror": true
+        },
+        {
+          "anchor": "rightArm",
+          "size": [
+            2,
+            3.2,
+            0.25
+          ],
+          "pos": [
+            -4.7,
+            -6.5,
+            0
+          ],
+          "rot": [
+            0,
+            0,
+            -90
+          ],
+          "tex": 1,
+          "faces": "flat",
+          "mirror": true
+        },
+        {
+          "anchor": "rightArm",
+          "size": [
+            2,
+            3.2,
+            0.25
+          ],
+          "pos": [
+            -4.7,
+            -8.5,
+            0
+          ],
+          "rot": [
+            0,
+            0,
+            -90
+          ],
+          "tex": 1,
+          "faces": "flat",
+          "mirror": true
+        },
+        {
+          "anchor": "rightArm",
+          "size": [
+            1.4,
+            3,
+            0.25
+          ],
+          "pos": [
+            -2.2,
+            -11.3,
+            -1.4
+          ],
+          "rot": [
+            0,
+            0,
+            0
+          ],
+          "tex": 1,
+          "faces": "flat",
+          "mirror": true
+        },
+        {
+          "anchor": "rightArm",
+          "size": [
+            1.4,
+            3,
+            0.25
+          ],
+          "pos": [
+            -2.2,
+            -11.3,
+            0
+          ],
+          "rot": [
+            0,
+            0,
+            0
+          ],
+          "tex": 1,
+          "faces": "flat",
+          "mirror": true
+        },
+        {
+          "anchor": "rightArm",
+          "size": [
+            1.4,
+            3,
+            0.25
+          ],
+          "pos": [
+            -2.2,
+            -11.3,
+            1.4
+          ],
+          "rot": [
+            0,
+            0,
+            0
+          ],
+          "tex": 1,
+          "faces": "flat",
+          "mirror": true
+        }
+      ]
+    }
+  ],
+  "bundles": [
+    {
+      "id": "kai_founder",
+      "name": "Kai Founder Bundle",
+      "items": [
+        "kai_crown",
+        "kai_phoenix_wings"
+      ]
+    },
+    {
+      "id": "shadow_assassin",
+      "name": "Shadow Assassin Bundle",
+      "items": [
+        "oni_mask",
+        "crimson_katana",
+        "shadow_claw"
+      ]
+    }
+  ]
+}
