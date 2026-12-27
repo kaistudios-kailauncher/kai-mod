@@ -1,3 +1,4 @@
-{ "schemaVersion": 1, "id": "kaiwardrobe", "version": "1.0.0", "name": "KaiWardrobe", "environment": "client",
+{ "schemaVersion": 1, "id": "kaiwardrobe", "version": "1.0.1", "name": "KaiWardrobe", "environment": "client",
   "entrypoints": { "client": ["com.kaistudios.kaiwardrobe.KaiWardrobe"] },
+  "mixins": ["kaiwardrobe.mixins.json"],
   "depends": { "fabricloader": ">=0.18.1", "minecraft": "1.21.11", "java": ">=21", "fabric-api": "*" } }
