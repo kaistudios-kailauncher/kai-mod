@@ -1,0 +1,7 @@
+{
+  "required": true,
+  "package": "com.kaistudios.kaiwardrobe.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": ["CapeHideMixin"],
+  "injectors": { "defaultRequire": 1 }
+}
